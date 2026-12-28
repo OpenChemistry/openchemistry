@@ -63,9 +63,9 @@ set(spglib_sha256 "b22fc9abae9716c574fbc6d55cfc53ed654a714fccc5657a26ff5d18114bd
 
 # libarchive
 list(APPEND projects libarchive)
-set(libarchive_version "3.8.9")
+set(libarchive_version "3.8.12")
 set(libarchive_url "https://github.com/libarchive/libarchive/archive/v${libarchive_version}.tar.gz")
-set(libarchive_sha256 "744346f6bca195c8f894f847bb32a16e9bcae6002624a58fadc81e80f595b3cb")
+set(libarchive_sha256 "3a4944481eaf483ce1773684aadffc6573a4b59943a0db8424cc18271e7b9ef4")
 
 # libmsym
 list(APPEND projects libmsym)
